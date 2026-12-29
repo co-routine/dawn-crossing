@@ -1,0 +1,13 @@
+{
+  "fps": 20,
+  "frames": [
+    {"hold": 1},
+    {"hold": 1},
+    {"hold": 2, "cue": "anticipation"},
+    {"hold": 4},
+    {"hold": 2, "cue": "release"},
+    {"hold": 2, "cue": "impact"},
+    {"hold": 2, "cue": "recovery"},
+    {"hold": 4}
+  ]
+}
