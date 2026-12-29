@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1126">
+<title>暁の渡り場 | ブラウザ版</title>
+<meta name="description" content="岩橋で旅人とドラゴンが向かい合う。足元の予兆が止まったら逃げて、魔法「燐光」を5回当てよう。">
+<link rel="canonical" href="https://co-routine.com/dawn-crossing/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta property="og:title" content="暁の渡り場">
+<meta property="og:description" content="岩橋で旅人とドラゴンが向かい合う。足元の予兆が止まったら逃げて、魔法「燐光」を5回当てよう。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://co-routine.com/dawn-crossing/">
+<meta property="og:image" content="https://co-routine.com/dawn-crossing/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://co-routine.com/dawn-crossing/share.png">
+<link rel="stylesheet" href="player.css">
+</head>
+<body data-game="dawn">
+<div class="app" id="app">
+<header><a href="../tidelight/#games" class="back"><span aria-hidden="true">‹</span> ゲーム一覧</a><h1>暁の渡り場</h1>
+<div class="actions"><button id="guide" aria-label="操作方法" aria-haspopup="dialog">操作方法</button><button id="fullscreen" aria-label="全画面にする" title="全画面"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8V2h6m4 0h6v6m0 4v6h-6m-4 0H2v-6"/></svg></button></div></header>
+<main>
+<section id="window" aria-label="ゲーム画面">
+<canvas id="canvas" width="960" height="540" tabindex="0" aria-label="暁の渡り場。B で戦闘開始。矢印で逃げ、J で魔法を放とう。"></canvas>
+<div id="loading" role="status">
+<div class="mark" aria-hidden="true">✦</div>
+<strong>暁の渡り場</strong>
+<p id="tip">ゲームの準備中…</p>
+<progress id="progress" max="100" value="0" aria-label="読み込み"></progress>
+<small id="hint">B で戦闘開始。矢印で逃げ、J で魔法を放とう。</small>
+<div class="retry" hidden><button onclick="location.reload()">もう一度読み込む</button> <a href="https://github.com/co-routine/dawn-crossing">Godot 版を入手</a></div>
+<noscript>プレイには JavaScript と WebGL 2 が必要です。<a href="https://github.com/co-routine/dawn-crossing">Godot 版を入手</a></noscript>
+</div>
+</section>
+<div id="pad">
+<div class="move" role="group" aria-label="移動">
+<div class="stick" aria-label="ドラッグして移動" role="application"><i></i></div>
+<span class="directions"><kbd>← ↑ ↓ →</kbd> 移動</span>
+</div>
+<div id="keys" aria-label="操作ボタン"><button data-key="KeyB"><kbd>B</kbd><span>戦闘</span></button><button data-key="KeyJ"><kbd>J</kbd><span>燐光</span></button><button data-key="KeyR"><kbd>R</kbd><span>リセット</span></button><button data-key="Space"><kbd>Space</kbd><span>羽ばたき</span></button><button data-key="KeyT"><kbd>T</kbd><span>輪郭</span></button><button data-key="KeyF"><kbd>F</kbd><span>夕日</span></button></div>
+</div>
+</main>
+<footer><small>3回の被弾で敗北。詠唱中は足が止まるので、まずは回避。</small><span><a href="https://github.com/co-routine/dawn-crossing">ソースコード</a><a href="./credits.html">クレジット</a></span></footer>
+<dialog aria-labelledby="guide-heading"><div class="panel"><h2 id="guide-heading">暁の渡り場 の操作</h2><p>岩橋で旅人とドラゴンが向かい合う。足元の予兆が止まったら逃げて、魔法「燐光」を5回当てよう。</p>
+<dl><dt>矢印 / WASD</dt><dd>8方向に移動する</dd><dt>B</dt><dd>戦闘を始める・終える</dd><dt>J</dt><dd>魔法を放つ。戦闘中のみ</dd><dt>R</dt><dd>最初からやり直す</dd><dt>Space</dt><dd>散策中にドラゴンを羽ばたかせる</dd><dt>T</dt><dd>描画スタイルを切り替える</dd><dt>F</dt><dd>夕日と火の粉を切り替える</dd></dl><p class="note">タッチ操作は左のスティックをドラッグして移動。横画面にすると大きく表示できます。</p>
+<form method="dialog"><button>ゲームに戻る</button></form></div></dialog>
+</div>
+<script src="game.js"></script>
+
+<script src="player.js"></script>
+</body></html>
