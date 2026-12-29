@@ -1,6 +1,6 @@
 # 暁の渡り場 | Dawn Crossing
 
-[ブラウザで遊ぶ](https://co-routine.com/dawn-crossing/) · [Godot プロジェクト](project/) · [ブラウザ版のファイル](https://github.com/co-routine/dawn-crossing/tree/gh-pages)
+[ブラウザで遊ぶ](https://biwakonbu.github.io/boxel-games/dawn-crossing/) · [Godot プロジェクト](project/) · [ブラウザ版のファイル](https://github.com/co-routine/dawn-crossing/tree/gh-pages)
 
 夕日に照らされた石の渡り場で、ひとりの旅人が赤いドラゴンと向き合います。歩き回って竜の羽ばたきを眺めることも、魔法で一騎打ちに挑むこともできる短いゲームです。
 
@@ -51,4 +51,4 @@ godot --headless --path project --script res://test_battle.gd
 
 > [Dawn Crossing](https://github.com/co-routine/dawn-crossing) © 2026 Dawn Crossing contributors · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-Web 版に同梱する Godot と第三者のライブラリには[個別のライセンス](https://co-routine.com/dawn-crossing/credits.html)が適用されます。
+Web 版に同梱する Godot と第三者のライブラリには[個別のライセンス](https://biwakonbu.github.io/boxel-games/dawn-crossing/credits.html)が適用されます。
